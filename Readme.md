@@ -235,7 +235,6 @@ SOFTWARE.
 
 **Amin Naseri Karimvand**  
 📧 Email: [akarimvand@gmail.com](mailto:akarimvand@gmail.com)  
-🐙 GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
 
 For questions, suggestions, or collaboration — feel free to reach out.
 
